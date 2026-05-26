@@ -1,0 +1,203 @@
+export default function CryptoTradeWithXander() {
+  const modules = [
+    {
+      title: "Module 01 — Crypto Trading Foundation",
+      desc: "Pelajari dasar crypto market, struktur market, psychology trading, dan pondasi sebelum entry market.",
+      link: "https://drive.google.com/drive/folders/1LayXBlaQiluUyVP04bmE4zskSM4h-RML?usp=drive_link"
+    },
+    {
+      title: "Module 02 — Smart Money Concept",
+      desc: "Memahami liquidity, BOS, CHoCH, order block, dan strategi smart money untuk entry presisi.",
+      link: "https://drive.google.com/drive/folders/1v1xLkfI4IUU5qojjAEbb3Vx1AUtr1bHT?usp=drive_link"
+    },
+    {
+      title: "Module 03 — Technical Analysis",
+      desc: "Belajar technical analysis modern untuk membaca trend market dan menentukan momentum terbaik.",
+      link: "https://drive.google.com/drive/folders/1wDRTMsREsZmQv17OVxh3D_AnKMBHmPTf?usp=drive_link"
+    },
+    {
+      title: "Module 04 — Risk Management",
+      desc: "Strategi mengelola modal, money management, dan membangun konsistensi trading jangka panjang.",
+      link: "https://drive.google.com/drive/folders/1fcpTXC9bUWBHBzWQ1FrZ-j0bdoa8BjtQ?usp=drive_link"
+    },
+    {
+      title: "Module 05 — Advanced Strategy",
+      desc: "Kombinasi setup premium, confluence trading, dan strategi advance untuk market crypto.",
+      link: "https://drive.google.com/drive/folders/1qbjvQOdvmnm62Fvnkzf4HOfOo_o3yHce?usp=drive_link"
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-black text-white overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.18),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(168,85,247,0.18),transparent_30%)]"></div>
+
+      <header className="relative z-10 border-b border-white/10 backdrop-blur-xl bg-white/5">
+        <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+          <div>
+            <h1 className="text-2xl md:text-3xl font-black tracking-wide">
+              Crypto Trade <span className="text-cyan-400">With Xander</span>
+            </h1>
+            <p className="text-white/60 text-sm mt-1">
+              Premium Ecourse Platform
+            </p>
+          </div>
+
+          <button className="px-5 py-2 rounded-full bg-cyan-500 hover:bg-cyan-400 transition-all duration-300 text-black font-semibold shadow-lg shadow-cyan-500/30">
+            Member Access
+          </button>
+        </div>
+      </header>
+
+      <section className="relative z-10 max-w-7xl mx-auto px-6 pt-24 pb-20">
+        <div className="grid lg:grid-cols-2 gap-14 items-center">
+          <div>
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/10 text-sm text-cyan-300 mb-6">
+              Professional Crypto Trading Education
+            </div>
+
+            <h2 className="text-5xl md:text-7xl font-black leading-tight">
+              Mastering
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">
+                Crypto Trading
+              </span>
+            </h2>
+
+            <p className="mt-8 text-lg text-white/70 leading-relaxed max-w-xl">
+              Bangun skill trading professional melalui materi premium, strategi modern, smart money concept, dan risk management yang digunakan trader berpengalaman.
+            </p>
+
+            <div className="flex flex-wrap gap-4 mt-10">
+              <a
+                href="#modules"
+                className="px-7 py-4 rounded-2xl bg-cyan-500 hover:bg-cyan-400 text-black font-bold transition-all duration-300 shadow-2xl shadow-cyan-500/30"
+              >
+                Explore Modules
+              </a>
+
+              <button className="px-7 py-4 rounded-2xl border border-white/10 bg-white/5 hover:bg-white/10 transition-all duration-300 text-white font-semibold">
+                Lifetime Access
+              </button>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="absolute inset-0 blur-3xl bg-cyan-500/20 rounded-full"></div>
+
+            <div className="relative rounded-[32px] border border-white/10 bg-white/5 backdrop-blur-2xl p-8 shadow-2xl">
+              <div className="flex items-center justify-between mb-8">
+                <div>
+                  <p className="text-white/50 text-sm">Learning Progress</p>
+                  <h3 className="text-2xl font-bold mt-2">Premium Member Dashboard</h3>
+                </div>
+
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-400 to-purple-500 flex items-center justify-center text-2xl font-black text-black">
+                  ₿
+                </div>
+              </div>
+
+              <div className="space-y-5">
+                {[85, 70, 95].map((value, idx) => (
+                  <div key={idx}>
+                    <div className="flex justify-between text-sm mb-2 text-white/70">
+                      <span>Trading Skill {idx + 1}</span>
+                      <span>{value}%</span>
+                    </div>
+
+                    <div className="h-3 rounded-full bg-white/10 overflow-hidden">
+                      <div
+                        className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-purple-500"
+                        style={{ width: `${value}%` }}
+                      ></div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="grid grid-cols-2 gap-4 mt-10">
+                <div className="rounded-2xl bg-black/40 border border-white/10 p-5">
+                  <p className="text-white/50 text-sm">Modules</p>
+                  <h4 className="text-3xl font-black mt-2">05</h4>
+                </div>
+
+                <div className="rounded-2xl bg-black/40 border border-white/10 p-5">
+                  <p className="text-white/50 text-sm">Access</p>
+                  <h4 className="text-3xl font-black mt-2">24/7</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="modules" className="relative z-10 max-w-7xl mx-auto px-6 pb-24">
+        <div className="text-center mb-16">
+          <h3 className="text-4xl md:text-5xl font-black">
+            Premium Course Modules
+          </h3>
+          <p className="mt-4 text-white/60 max-w-2xl mx-auto">
+            Semua materi tersusun rapi dan dapat diakses langsung melalui dashboard pembelajaran premium.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
+          {modules.map((module, index) => (
+            <div
+              key={index}
+              className="group rounded-[28px] border border-white/10 bg-white/5 backdrop-blur-xl p-7 hover:border-cyan-400/40 hover:-translate-y-2 transition-all duration-500 shadow-xl"
+            >
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-400 to-purple-500 flex items-center justify-center text-black font-black text-xl mb-6">
+                {index + 1}
+              </div>
+
+              <h4 className="text-2xl font-bold leading-snug mb-4 group-hover:text-cyan-300 transition-all duration-300">
+                {module.title}
+              </h4>
+
+              <p className="text-white/65 leading-relaxed mb-8 min-h-[100px]">
+                {module.desc}
+              </p>
+
+              <a
+                href={module.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center w-full px-5 py-4 rounded-2xl bg-cyan-500 hover:bg-cyan-400 text-black font-bold transition-all duration-300 shadow-lg shadow-cyan-500/20"
+              >
+                Open Course Material
+              </a>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="relative z-10 px-6 pb-24">
+        <div className="max-w-7xl mx-auto rounded-[36px] overflow-hidden border border-white/10 bg-gradient-to-r from-cyan-500/10 to-purple-500/10 backdrop-blur-2xl p-10 md:p-16">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <h3 className="text-4xl md:text-5xl font-black leading-tight">
+                Upgrade Your Trading Skill Today
+              </h3>
+
+              <p className="mt-6 text-white/70 text-lg leading-relaxed max-w-2xl">
+                Belajar trading crypto secara sistematis melalui materi premium yang dirancang untuk membantu meningkatkan mindset, technical analysis, dan consistency trading.
+              </p>
+            </div>
+
+            <div className="flex justify-center lg:justify-end">
+              <a
+                href="#modules"
+                className="px-10 py-5 rounded-2xl bg-cyan-500 hover:bg-cyan-400 transition-all duration-300 text-black text-lg font-black shadow-2xl shadow-cyan-500/30"
+              >
+                Start Learning Now
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer className="relative z-10 border-t border-white/10 py-8 text-center text-white/40 text-sm">
+        © 2026 Crypto Trade With Xander — Premium Ecourse Platform
+      </footer>
+    </div>
+  );
+}
